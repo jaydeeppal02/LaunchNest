@@ -1,0 +1,61 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: "bai jamjuree", sans-serif;
+    line-height: 1.7;
+    scroll-behavior: smooth;
+}
+
+.section-padding {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.divider {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar .navbar-nav .nav-link {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--bs-success);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--bs-success);
+}
+
+.navbar-toggler {
+    color: rgb(62, 188, 62);
+}
+
+
+.border-hover {
+    transition: all 0.4s ease;
+    border: 2px solid transparent;
+}
+
+.border-hover:hover {
+    /* border-color: var(--bs-green); */
+    transform: scale(1.1);
+}
+
+.featureimg {
+    height: 200px;
+}
+
+.nav-link {
+    color: white;
+    font-size: large;
+    font-weight: 800;
+}
